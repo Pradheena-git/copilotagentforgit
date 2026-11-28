@@ -1,0 +1,19 @@
+# ArchGuard configuration: maps code paths to standards and ADRs
+version: 1
+agent: ArchGuard
+areas:
+  frontend:
+    paths: ["web/**"]
+    standards: ["docs/standards/frontend.md"]
+    adrs: ["0002"]
+  backend:
+    paths: ["api/**"]
+    standards: ["docs/standards/backend.md"]
+    adrs: ["0001", "0002"]
+  infra:
+    paths: ["infra/**", ".github/workflows/**"]
+    standards: ["docs/standards/infra.md"]
+    adrs: ["0003"]
+cross_area:
+  - when: "api/** error responses change"
+    notify: frontend
