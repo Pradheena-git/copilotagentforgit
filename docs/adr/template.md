@@ -7,7 +7,10 @@ Deciders:
 Source: PR #, meeting, or email
 
 ## Context
+
 ## Decision
+
 ## Consequences
+
 ## Enforcement
-How compliance is checked: linter rule, PR review by StandardKeeper, or manual.
+How compliance is checked: linter rule, PR review by ArchGuard, or manual.
