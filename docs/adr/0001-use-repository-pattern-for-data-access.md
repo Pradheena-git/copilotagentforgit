@@ -14,4 +14,4 @@ All database access goes through repository classes in `api/src/repositories/`. 
 Easier testing and DB swaps; one extra layer per entity.
 
 ## Enforcement
-StandardKeeper flags any DB client import outside `api/src/repositories/`.
+ArchGuard flags any DB client import outside `api/src/repositories/`.
